@@ -1,0 +1,3 @@
+6008bb43f2b8785edf5a72b057ecf6e6843c8c1c3ab1e7eccb338c7e161cc13a  NetworkOps-Circuit-Linux-x64-NetCalc.zip
+70e6746c737718d34012ad36c77d49cebf01b8231a19e18a66fbe671978e8c0e  NetworkOps-Circuit-macOS-NetCalc.zip
+1589d1d2144c5a9596427d57cf7509c9d4c4d2eaf6d7abf6087136a2a7c82f78  NetworkOps-Circuit-Windows-NetCalc.zip
